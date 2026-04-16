@@ -1,0 +1,395 @@
+* 
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #1565c0;
+}
+
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hero {
+    background-image: url('images/new-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    text-align: center;
+    color: yellow;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    background: #0d47a1;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1565c0;
+    transform: translateY(-3px);
+}
+
+/* HERO PHOTO BUTTONS */
+.photo-button-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.bg-photo-btn {
+    display: inline-block;
+    padding: 60px 80px;
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.bg-photo-btn:hover {
+    filter: brightness(1.2);
+    transform: translateY(-5px);
+}
+
+/* Replace these with your own images */
+.photo1 {
+    background-image: url('images/photo1.jpg');
+}
+
+.photo2 {
+    background-image: url('images/photo2.jpg');
+}
+
+.photo3 {
+    background-image: url('images/photo3.jpg');
+}
+
+/* CONTACT FORM */
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid #0d47a1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    cursor: pointer;
+}
+
+/* INFO SECTION */
+.info-section {
+    padding: 40px 0;
+}
+
+/* Each row */
+.info-row {
+    padding: 25px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.info-row h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.info-row p {
+    font-size: 1.1rem;
+}
+
+/* Alternating background colors */
+.color1 {
+    background: #0d47a1;
+}
+
+.color2 {
+    background: #1565c0;
+}
+
+.color3 {
+    background: #1e88e5;
+}
+
+
+
+
+/* PHOTO ROW */
+.photo-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.image-button {
+    position: relative;
+    display: inline-block;
+    width: fit-content;   /* critical */
+    text-decoration: none;
+}
+
+.image-button img {
+    width: 250px;
+    display: block;
+    border-radius: 0; /* pixel art is square */
+    image-rendering: pixelated;
+
+    /* Pixel‑art border */
+    border: 6px solid #000;
+    outline: 4px solid #fff;
+    box-shadow: 0 0 0 6px #000;
+}
+
+
+.button-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 900; /* extra bold */
+    letter-spacing: 1px;
+    pointer-events: none;
+
+    /* Stronger drop shadow */
+    text-shadow:
+        3px 3px 0 #000,
+        -3px 3px 0 #000,
+        3px -3px 0 #000,
+        -3px -3px 0 #000;
+}
+
+
+.image-button:hover img {
+    transform: scale(1.05);
+    transition: 0.2s;
+    filter: brightness(1.2);
+}
+
+
+
+
+/* RESPONSIVE NAVIGATION */
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #0d47a1;
+        width: 100%;
+        flex-direction: column;
+        display: none;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked + .hamburger + .nav-links {
+        display: flex;
+    }
+
+    .photo-button-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+.image-button {
+    position: relative;
+    display: inline-block;
+    width: fit-content;   /* ← THIS fixes the centering */
+    text-decoration: none;
+}
+
+.image-button img {
+    width: 250px;
+    border-radius: 10px;
+    display: block;
+}
+
+.button-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    pointer-events: none;
+}
+
+.image-button:hover img {
+    transform: scale(1.05);
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* ============================
+   IMAGE BUTTON STYLES
+   ============================ */
+
+.image-button {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    text-decoration: none;
+}
+
+.image-button img {
+    width: 250px;
+    display: block;
+    border-radius: 0;
+    image-rendering: pixelated;
+
+    border: 6px solid #000;
+    outline: 4px solid #fff;
+    box-shadow: 0 0 0 6px #000;
+}
+
+.button-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+
+    text-shadow:
+        3px 3px 0 #000,
+        -3px 3px 0 #000,
+        3px -3px 0 #000,
+        -3px -3px 0 #000;
+
+    pointer-events: none;
+}
+
+.image-button:hover img {
+    transform: scale(1.05);
+    transition: 0.2s;
+    filter: brightness(1.2);
+}
+
+video {
+  max-width: 100%;
+  border: 6px solid black;
+  outline: 4px solid white;
+  box-shadow: 0 0 0 6px black;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
+
+.hero h1,
+.hero p {
+  position: relative;
+  z-index: 1;
+}
+
+
+.video-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically (if the container has height) */
+}
+
+}
+
